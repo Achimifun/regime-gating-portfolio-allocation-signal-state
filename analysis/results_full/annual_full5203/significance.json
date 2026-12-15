@@ -1,0 +1,517 @@
+{
+  "sharpe": {
+    "metric": "sharpe",
+    "benchmark": "equal_weight",
+    "n_years": 12,
+    "pairs": {
+      "expert_low_beta": {
+        "diff": -0.08965757787009361,
+        "ci_lo": -0.3968913891906095,
+        "ci_hi": 0.29797426354959006,
+        "crosses_zero": true,
+        "wilcoxon_p": 0.33935546875,
+        "n_years": 12,
+        "holm_p": 1.0
+      },
+      "expert_low_turnover": {
+        "diff": 0.09789183402201457,
+        "ci_lo": -0.05085533156009414,
+        "ci_hi": 0.2665541407176868,
+        "crosses_zero": true,
+        "wilcoxon_p": 0.423828125,
+        "n_years": 12,
+        "holm_p": 1.0
+      },
+      "expert_low_vol": {
+        "diff": 0.28350339676192726,
+        "ci_lo": 0.12889181924958612,
+        "ci_hi": 0.4418856011690194,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.0068359375,
+        "n_years": 12,
+        "holm_p": 0.041015625
+      },
+      "expert_momentum": {
+        "diff": -0.14788386626423558,
+        "ci_lo": -0.40094046361901386,
+        "ci_hi": 0.07018368657299767,
+        "crosses_zero": true,
+        "wilcoxon_p": 0.33935546875,
+        "n_years": 12,
+        "holm_p": 1.0
+      },
+      "expert_reversal": {
+        "diff": 0.07110815487181289,
+        "ci_lo": -0.025871640096546453,
+        "ci_hi": 0.18734516867700257,
+        "crosses_zero": true,
+        "wilcoxon_p": 0.5185546875,
+        "n_years": 12,
+        "holm_p": 1.0
+      },
+      "gate_active": {
+        "diff": 0.3475315091842883,
+        "ci_lo": 0.14482122546224255,
+        "ci_hi": 0.580518879013279,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.00244140625,
+        "n_years": 12,
+        "holm_p": 0.02197265625
+      },
+      "gbrt": {
+        "diff": 0.004263248643479919,
+        "ci_lo": 0.0027703059684542845,
+        "ci_hi": 0.005767051644414251,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.00341796875,
+        "n_years": 12,
+        "holm_p": 0.02392578125
+      },
+      "ridge": {
+        "diff": 0.005511213738984888,
+        "ci_lo": 0.00364712734350787,
+        "ci_hi": 0.007351269302915991,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.0009765625,
+        "n_years": 12,
+        "holm_p": 0.009765625
+      },
+      "risk_parity": {
+        "diff": 0.2235618478574074,
+        "ci_lo": 0.1209050113637762,
+        "ci_hi": 0.33599906655809253,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.00244140625,
+        "n_years": 12,
+        "holm_p": 0.02197265625
+      },
+      "static_experts": {
+        "diff": 0.08264457186914824,
+        "ci_lo": -0.01285746611433869,
+        "ci_hi": 0.18106538993090004,
+        "crosses_zero": true,
+        "wilcoxon_p": 0.26611328125,
+        "n_years": 12,
+        "holm_p": 1.0
+      }
+    },
+    "friedman": {
+      "stat": 30.681818181818187,
+      "p": 0.0006620693616484967,
+      "n_models": 11,
+      "n_years": 12
+    }
+  },
+  "cagr": {
+    "metric": "cagr",
+    "benchmark": "equal_weight",
+    "n_years": 12,
+    "pairs": {
+      "expert_low_beta": {
+        "diff": -0.03460347124829633,
+        "ci_lo": -0.10011061709485836,
+        "ci_hi": 0.037517764956592065,
+        "crosses_zero": true,
+        "wilcoxon_p": 0.33935546875,
+        "n_years": 12,
+        "holm_p": 1.0
+      },
+      "expert_low_turnover": {
+        "diff": 0.016822152500945087,
+        "ci_lo": -0.024952612521597167,
+        "ci_hi": 0.061692274998297776,
+        "crosses_zero": true,
+        "wilcoxon_p": 0.67724609375,
+        "n_years": 12,
+        "holm_p": 1.0
+      },
+      "expert_low_vol": {
+        "diff": 0.03340775354731065,
+        "ci_lo": -0.004238078212022417,
+        "ci_hi": 0.06902015941362594,
+        "crosses_zero": true,
+        "wilcoxon_p": 0.12939453125,
+        "n_years": 12,
+        "holm_p": 0.7763671875
+      },
+      "expert_momentum": {
+        "diff": -0.0052626596208399865,
+        "ci_lo": -0.042506096001134246,
+        "ci_hi": 0.031762955762689185,
+        "crosses_zero": true,
+        "wilcoxon_p": 0.7333984375,
+        "n_years": 12,
+        "holm_p": 1.0
+      },
+      "expert_reversal": {
+        "diff": 0.03819755577404901,
+        "ci_lo": 0.00028898974691312496,
+        "ci_hi": 0.07772355443345332,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.12939453125,
+        "n_years": 12,
+        "holm_p": 0.7763671875
+      },
+      "gate_active": {
+        "diff": 0.08311563418378713,
+        "ci_lo": 0.04481156153259075,
+        "ci_hi": 0.12317850319646867,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.00048828125,
+        "n_years": 12,
+        "holm_p": 0.0048828125
+      },
+      "gbrt": {
+        "diff": 0.0009638130436281076,
+        "ci_lo": 0.0004574668825937781,
+        "ci_hi": 0.0014485492166073498,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.0048828125,
+        "n_years": 12,
+        "holm_p": 0.0390625
+      },
+      "ridge": {
+        "diff": 0.0013584178142293808,
+        "ci_lo": 0.000847273914384579,
+        "ci_hi": 0.0017907548240406225,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.0009765625,
+        "n_years": 12,
+        "holm_p": 0.0087890625
+      },
+      "risk_parity": {
+        "diff": 0.0274890277561529,
+        "ci_lo": 0.0048896459113095345,
+        "ci_hi": 0.04853670282984843,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.09228515625,
+        "n_years": 12,
+        "holm_p": 0.64599609375
+      },
+      "static_experts": {
+        "diff": 0.009882629727558883,
+        "ci_lo": -0.012192753288536438,
+        "ci_hi": 0.03291286218492666,
+        "crosses_zero": true,
+        "wilcoxon_p": 0.30126953125,
+        "n_years": 12,
+        "holm_p": 1.0
+      }
+    },
+    "friedman": {
+      "stat": 36.04545454545456,
+      "p": 8.267540399547796e-05,
+      "n_models": 11,
+      "n_years": 12
+    }
+  },
+  "cvar_5": {
+    "metric": "cvar_5",
+    "benchmark": "equal_weight",
+    "n_years": 12,
+    "pairs": {
+      "expert_low_beta": {
+        "diff": 0.027604830159710398,
+        "ci_lo": 0.0168152960719494,
+        "ci_hi": 0.03929177287525384,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.00146484375,
+        "n_years": 12,
+        "holm_p": 0.01171875
+      },
+      "expert_low_turnover": {
+        "diff": 0.00989363374327064,
+        "ci_lo": 0.0032989187761330676,
+        "ci_hi": 0.016616469865950067,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.02099609375,
+        "n_years": 12,
+        "holm_p": 0.10498046875
+      },
+      "expert_low_vol": {
+        "diff": 0.028570001862684824,
+        "ci_lo": 0.017334814514574064,
+        "ci_hi": 0.03964994114399672,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.0048828125,
+        "n_years": 12,
+        "holm_p": 0.0341796875
+      },
+      "expert_momentum": {
+        "diff": -0.010378025187307877,
+        "ci_lo": -0.018005843104756024,
+        "ci_hi": -0.0009380471117104224,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.09228515625,
+        "n_years": 12,
+        "holm_p": 0.27685546875
+      },
+      "expert_reversal": {
+        "diff": -0.00446928939949567,
+        "ci_lo": -0.014395103311668211,
+        "ci_hi": 0.0032401025805823876,
+        "crosses_zero": true,
+        "wilcoxon_p": 0.5693359375,
+        "n_years": 12,
+        "holm_p": 0.5693359375
+      },
+      "gate_active": {
+        "diff": 0.021442232085569207,
+        "ci_lo": 0.013964307377670042,
+        "ci_hi": 0.027653602186835314,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.00048828125,
+        "n_years": 12,
+        "holm_p": 0.0048828125
+      },
+      "gbrt": {
+        "diff": 0.00014956442403929807,
+        "ci_lo": 1.6484558356438928e-05,
+        "ci_hi": 0.00029409409422469685,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.05224609375,
+        "n_years": 12,
+        "holm_p": 0.208984375
+      },
+      "ridge": {
+        "diff": 0.00014379682052387266,
+        "ci_lo": -8.758038552371858e-06,
+        "ci_hi": 0.00028169956116943525,
+        "crosses_zero": true,
+        "wilcoxon_p": 0.10986328125,
+        "n_years": 12,
+        "holm_p": 0.27685546875
+      },
+      "risk_parity": {
+        "diff": 0.019026606478574824,
+        "ci_lo": 0.011463153224092582,
+        "ci_hi": 0.026639798462729482,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.0048828125,
+        "n_years": 12,
+        "holm_p": 0.0341796875
+      },
+      "static_experts": {
+        "diff": 0.012392870965648643,
+        "ci_lo": 0.00867676560644243,
+        "ci_hi": 0.016011029193326264,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.00048828125,
+        "n_years": 12,
+        "holm_p": 0.0048828125
+      }
+    },
+    "friedman": {
+      "stat": 64.60606060606062,
+      "p": 4.820985156431323e-10,
+      "n_models": 11,
+      "n_years": 12
+    }
+  },
+  "avg_turnover": {
+    "metric": "avg_turnover",
+    "benchmark": "equal_weight",
+    "n_years": 12,
+    "pairs": {
+      "expert_low_beta": {
+        "diff": 0.07987823551915195,
+        "ci_lo": 0.0577729914739966,
+        "ci_hi": 0.10216173739305788,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.00048828125,
+        "n_years": 12,
+        "holm_p": 0.0048828125
+      },
+      "expert_low_turnover": {
+        "diff": 0.10029705126466149,
+        "ci_lo": 0.09096096892701334,
+        "ci_hi": 0.10772880611179474,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.00048828125,
+        "n_years": 12,
+        "holm_p": 0.0048828125
+      },
+      "expert_low_vol": {
+        "diff": 0.09017423171167194,
+        "ci_lo": 0.07548731996109527,
+        "ci_hi": 0.1031322847702089,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.00048828125,
+        "n_years": 12,
+        "holm_p": 0.0048828125
+      },
+      "expert_momentum": {
+        "diff": 0.2691951068937692,
+        "ci_lo": 0.262286093230718,
+        "ci_hi": 0.2763472301600838,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.00048828125,
+        "n_years": 12,
+        "holm_p": 0.0048828125
+      },
+      "expert_reversal": {
+        "diff": 0.44873617271903,
+        "ci_lo": 0.4198979366704676,
+        "ci_hi": 0.4789402252107317,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.00048828125,
+        "n_years": 12,
+        "holm_p": 0.0048828125
+      },
+      "gate_active": {
+        "diff": 0.19965661777110397,
+        "ci_lo": 0.18110588119722798,
+        "ci_hi": 0.21866385238110506,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.00048828125,
+        "n_years": 12,
+        "holm_p": 0.0048828125
+      },
+      "gbrt": {
+        "diff": 0.0003489543387640501,
+        "ci_lo": 6.97128705724213e-05,
+        "ci_hi": 0.0007526276358249055,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.04248046875,
+        "n_years": 12,
+        "holm_p": 0.0849609375
+      },
+      "ridge": {
+        "diff": -0.00014553216934855284,
+        "ci_lo": -0.00025300797206606374,
+        "ci_hi": 1.1263885184668652e-05,
+        "crosses_zero": true,
+        "wilcoxon_p": 0.05224609375,
+        "n_years": 12,
+        "holm_p": 0.0849609375
+      },
+      "risk_parity": {
+        "diff": 0.05790133437167635,
+        "ci_lo": 0.04758447992676401,
+        "ci_hi": 0.06710507209986476,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.00048828125,
+        "n_years": 12,
+        "holm_p": 0.0048828125
+      },
+      "static_experts": {
+        "diff": 0.13246178116271287,
+        "ci_lo": 0.12484129958388675,
+        "ci_hi": 0.13971479916902108,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.00048828125,
+        "n_years": 12,
+        "holm_p": 0.0048828125
+      }
+    },
+    "friedman": {
+      "stat": 116.30303030303037,
+      "p": 2.841392861072387e-20,
+      "n_models": 11,
+      "n_years": 12
+    }
+  },
+  "mean_active": {
+    "metric": "mean_active",
+    "benchmark": "equal_weight",
+    "n_years": 12,
+    "pairs": {
+      "expert_low_beta": {
+        "diff": -0.04673353968358548,
+        "ci_lo": -0.11419629054020042,
+        "ci_hi": 0.02600639853670208,
+        "crosses_zero": true,
+        "wilcoxon_p": 0.2333984375,
+        "n_years": 12,
+        "holm_p": 1.0
+      },
+      "expert_low_turnover": {
+        "diff": 0.011568869912214485,
+        "ci_lo": -0.028167902702458666,
+        "ci_hi": 0.05452224420757256,
+        "crosses_zero": true,
+        "wilcoxon_p": 0.6220703125,
+        "n_years": 12,
+        "holm_p": 1.0
+      },
+      "expert_low_vol": {
+        "diff": 0.019791699889042284,
+        "ci_lo": -0.01495715253615387,
+        "ci_hi": 0.055193485262408616,
+        "crosses_zero": true,
+        "wilcoxon_p": 0.5185546875,
+        "n_years": 12,
+        "holm_p": 1.0
+      },
+      "expert_momentum": {
+        "diff": -0.00017896255554867546,
+        "ci_lo": -0.03875391035684677,
+        "ci_hi": 0.03675558557099534,
+        "crosses_zero": true,
+        "wilcoxon_p": 1.0,
+        "n_years": 12,
+        "holm_p": 1.0
+      },
+      "expert_reversal": {
+        "diff": 0.03369513014504809,
+        "ci_lo": -0.0013886430424053906,
+        "ci_hi": 0.06805221487264412,
+        "crosses_zero": true,
+        "wilcoxon_p": 0.1513671875,
+        "n_years": 12,
+        "holm_p": 1.0
+      },
+      "gate_active": {
+        "diff": 0.06845421740274206,
+        "ci_lo": 0.03328853013684713,
+        "ci_hi": 0.1099718820608373,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.00048828125,
+        "n_years": 12,
+        "holm_p": 0.0048828125
+      },
+      "gbrt": {
+        "diff": 0.0008552994407199531,
+        "ci_lo": 0.00043369541631427223,
+        "ci_hi": 0.0012774947755482594,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.0048828125,
+        "n_years": 12,
+        "holm_p": 0.0390625
+      },
+      "ridge": {
+        "diff": 0.001192894763735075,
+        "ci_lo": 0.0007962167107311585,
+        "ci_hi": 0.0014997157570231917,
+        "crosses_zero": false,
+        "wilcoxon_p": 0.0009765625,
+        "n_years": 12,
+        "holm_p": 0.0087890625
+      },
+      "risk_parity": {
+        "diff": 0.017953116056011072,
+        "ci_lo": -0.005046240216928286,
+        "ci_hi": 0.04196732017924341,
+        "crosses_zero": true,
+        "wilcoxon_p": 0.26611328125,
+        "n_years": 12,
+        "holm_p": 1.0
+      },
+      "static_experts": {
+        "diff": 0.0036564313242113886,
+        "ci_lo": -0.01773497562856349,
+        "ci_hi": 0.0282181242383853,
+        "crosses_zero": true,
+        "wilcoxon_p": 0.9697265625,
+        "n_years": 12,
+        "holm_p": 1.0
+      }
+    },
+    "friedman": {
+      "stat": 28.863636363636374,
+      "p": 0.0013109706819155217,
+      "n_models": 11,
+      "n_years": 12
+    }
+  }
+}

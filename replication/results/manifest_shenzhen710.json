@@ -1,0 +1,21 @@
+{
+  "first_test": 2014,
+  "last_test": 2025,
+  "train_years": 5,
+  "seeds": [
+    7,
+    19,
+    42
+  ],
+  "epochs": 200,
+  "cost_bps": 10.0,
+  "panel": {
+    "panel_path": "/Users/yilewang/workspace/10-projects/29-resubmit/analysis/data_full_tencent/panel_monthly.parquet",
+    "n_codes": 631,
+    "n_periods": 262,
+    "mean_universe": 342.0229007633588,
+    "drop_delisted": false,
+    "liquid_quantile": null
+  },
+  "n_windows": 12
+}

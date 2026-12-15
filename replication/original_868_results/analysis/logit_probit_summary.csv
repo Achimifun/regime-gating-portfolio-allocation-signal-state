@@ -1,0 +1,7 @@
+Dependent variable,Model,Observations,Base rate,analysis R²,In-sample accuracy,Out-of-sample accuracy
+analysis（Highanalysis）,logit,235,0.323,0.449,0.834,0.874
+analysis（Highanalysis）,probit,235,0.323,0.436,0.834,0.869
+analysis（analysis）,logit,235,0.336,0.406,0.809,0.754
+analysis（analysis）,probit,235,0.336,0.413,0.809,0.76
+analysis（analysis）,logit,235,0.243,0.041,0.528,0.726
+analysis（analysis）,probit,235,0.243,0.042,0.532,0.726

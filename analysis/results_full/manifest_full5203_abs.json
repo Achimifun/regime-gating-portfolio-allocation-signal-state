@@ -1,0 +1,19 @@
+{
+  "first_test": 2014,
+  "last_test": 2025,
+  "train_years": 5,
+  "seeds": [
+    7
+  ],
+  "epochs": 200,
+  "cost_bps": 10.0,
+  "panel": {
+    "panel_path": "data_full_ak/panel_monthly.parquet",
+    "n_codes": 4951,
+    "n_periods": 262,
+    "mean_universe": 1844.8587786259543,
+    "drop_delisted": false,
+    "liquid_quantile": null
+  },
+  "n_windows": 12
+}

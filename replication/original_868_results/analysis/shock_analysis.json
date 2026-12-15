@@ -1,0 +1,23 @@
+{
+  "shock_years": {
+    "2015": "Stock-market turbulence",
+    "2016": "Circuit-breaker implementation",
+    "2018": "China-US trade tensions",
+    "2020": "COVID-19 shock",
+    "2022": "Russia-Ukraine conflict and pandemic restrictions"
+  },
+  "shock_mean": 0.17284946985009647,
+  "control_mean": 0.07282716940789835,
+  "diff": 0.10002230044219812,
+  "ci_lo": -0.0806758632380555,
+  "ci_hi": 0.27642881300545047,
+  "p": 0.298,
+  "n_shock": 5,
+  "n_control": 7,
+  "vol_shock": 0.29081821902744365,
+  "vol_control": 0.20177967034941466,
+  "switch_shock": 3.2,
+  "switch_control": 3.2857142857142856,
+  "disp_shock": 0.1122488006762142,
+  "disp_control": 0.10602039183559399
+}

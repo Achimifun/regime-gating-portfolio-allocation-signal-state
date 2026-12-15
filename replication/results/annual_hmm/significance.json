@@ -1,0 +1,32 @@
+{
+  "sharpe": {
+    "error": "analysis equal_weight analysis Medium",
+    "models": [
+      "gate_hmm"
+    ]
+  },
+  "cagr": {
+    "error": "analysis equal_weight analysis Medium",
+    "models": [
+      "gate_hmm"
+    ]
+  },
+  "cvar_5": {
+    "error": "analysis equal_weight analysis Medium",
+    "models": [
+      "gate_hmm"
+    ]
+  },
+  "avg_turnover": {
+    "error": "analysis equal_weight analysis Medium",
+    "models": [
+      "gate_hmm"
+    ]
+  },
+  "mean_active": {
+    "error": "analysis equal_weight analysis Medium",
+    "models": [
+      "gate_hmm"
+    ]
+  }
+}

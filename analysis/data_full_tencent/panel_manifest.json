@@ -1,0 +1,16 @@
+{
+  "panel_rows": 286658,
+  "panel_codes": 1507,
+  "months": 262,
+  "month_min": "2005-01-27",
+  "month_max": "2026-10-30",
+  "mean_universe": 668.6450381679389,
+  "n_delist_buffer": 133,
+  "rules": {
+    "min_month_days": 5,
+    "liquidity_quantile": 0.3,
+    "min_listed_months": 6,
+    "st_pattern": "(?:ST|\\*|退$|退市|摘牌)",
+    "turnover_definition": "mean(volume,20)/mean(volume,250)"
+  }
+}
