@@ -1,0 +1,17 @@
+{
+  "panel_rows": 750557,
+  "panel_codes": 5203,
+  "months": 262,
+  "month_min": "2005-01-27",
+  "month_max": "2026-10-30",
+  "mean_universe": 1844.8587786259543,
+  "n_delist_buffer": 0,
+  "rules": {
+    "min_month_days": 5,
+    "liquidity_quantile": 0.3,
+    "min_listed_months": 6,
+    "st_pattern": "(?:ST|\\*|退$|退市|摘牌)",
+    "turnover_definition": "20-day mean daily turnover",
+    "amount_definition": "daily turnover value (CNY)"
+  }
+}
