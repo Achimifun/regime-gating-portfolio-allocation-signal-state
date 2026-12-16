@@ -38,7 +38,9 @@ from model import (  # noqa: E402
 )
 
 RESULTS = ROOT / "results"
-OUT = Path(r"F:\work-environment\output\rac-map-theory\figures")
+if not (RESULTS / "exp_ashare_active").is_dir():
+    RESULTS = ROOT / "original_868_results" / "experiment"
+OUT = ROOT / "figures"
 OUT.mkdir(parents=True, exist_ok=True)
 
 # Chineseanalysis

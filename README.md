@@ -46,7 +46,7 @@ python -m pip install -r replication_revise/requirements.txt
 python replication_revise/code/stat_tests.py --dir replication_revise/results/annual_full5203 --metric sharpe --benchmark equal_weight --out audit-output/annual
 ```
 
-The [replication notes](replication_revise/README.md) list the original experiment commands. A fresh training run requires adapting the archived absolute paths to the checkout. The supplied market-state series aligns some holding-period returns with their formation months. Reassessing strictly out-of-sample performance requires correcting that timing and rerunning the evaluation.
+The [replication notes](replication_revise/README.md) list the original experiment commands. For a fresh training run, follow the working-directory instructions in the replication notes. The supplied market-state series aligns some holding-period returns with their formation months. Reassessing strictly out-of-sample performance requires correcting that timing and rerunning the evaluation.
 
 ## Citation
 

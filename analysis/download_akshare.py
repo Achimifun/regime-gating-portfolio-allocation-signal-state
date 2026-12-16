@@ -9,7 +9,7 @@ from pathlib import Path
 
 import pandas as pd
 
-OUT = Path("/Users/yilewang/workspace/10-projects/29-resubmit/analysis/data_full_ak")
+OUT = Path(__file__).resolve().parent / "data_full_ak"
 DAILY = OUT / "daily"
 DAILY.mkdir(parents=True, exist_ok=True)
 lock = threading.Lock()
@@ -52,7 +52,7 @@ def fetch(code: str) -> str:
 
 
 def main() -> None:
-    sec = pd.read_parquet("/Users/yilewang/workspace/10-projects/29-resubmit/analysis/data_full_tencent/securities.parquet")
+    sec = pd.read_parquet(OUT.parent / "data_full_tencent" / "securities.parquet")
     codes = sec["code"].astype(str).str.zfill(6).tolist()
     print(f"universe={len(codes)}", flush=True)
     t0 = time.time()

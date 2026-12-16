@@ -11,7 +11,7 @@ from pathlib import Path
 import pandas as pd
 import requests
 
-OUT = Path("/Users/yilewang/workspace/10-projects/29-resubmit/analysis/data_full_tencent")
+OUT = Path(__file__).resolve().parent / "data_full_tencent"
 DAILY = OUT / "daily"
 DAILY.mkdir(parents=True, exist_ok=True)
 URL = "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/fqkline/get"

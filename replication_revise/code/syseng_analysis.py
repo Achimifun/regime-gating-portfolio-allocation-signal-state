@@ -20,6 +20,8 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 RES = ROOT / "results"
+if not (RES / "exp_ashare_active").is_dir():
+    RES = ROOT / "original_868_results" / "experiment"
 OUT = ROOT / "syseng" / "results"
 FIG = ROOT / "syseng" / "figures"
 OUT.mkdir(parents=True, exist_ok=True)

@@ -8,7 +8,7 @@ import json
 import sys
 from pathlib import Path
 
-ROOT = Path("/Users/yilewang/workspace/10-projects/29-resubmit/replication")
+ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "code"))
 
 import panel_ashare as pa  # noqa: E402

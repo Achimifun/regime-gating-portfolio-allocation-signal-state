@@ -11,8 +11,8 @@ import numpy as np
 import pandas as pd
 from matplotlib.patches import Patch
 
-BASE = Path("/Users/yilewang/workspace/10-projects/29-resubmit/analysis")
-OUT = Path("/Users/yilewang/workspace/10-projects/29-resubmit/manuscript/figures")
+BASE = Path(__file__).resolve().parent
+OUT = Path(__file__).resolve().parents[1] / "replication_revise" / "figures"
 OUT.mkdir(parents=True, exist_ok=True)
 
 plt.rcParams.update({

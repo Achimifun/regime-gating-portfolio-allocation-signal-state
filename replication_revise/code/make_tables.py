@@ -19,7 +19,9 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 RESULTS = ROOT / "results"
-OUT = Path(r"F:\work-environment\output\rac-map-theory\tables")
+if not (RESULTS / "exp_ashare_active").is_dir():
+    RESULTS = ROOT / "original_868_results" / "experiment"
+OUT = ROOT / "tables"
 OUT.mkdir(parents=True, exist_ok=True)
 
 CN = {

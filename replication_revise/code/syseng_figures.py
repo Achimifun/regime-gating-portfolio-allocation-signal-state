@@ -14,6 +14,8 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 SYS = ROOT / "syseng"
 RES = SYS / "results"
+if not (RES / "year_level.csv").is_file():
+    RES = ROOT / "original_868_results" / "analysis"
 FIG = SYS / "figures"
 FIG.mkdir(parents=True, exist_ok=True)
 

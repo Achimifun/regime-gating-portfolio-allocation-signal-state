@@ -24,7 +24,7 @@ import numpy as np
 import pandas as pd
 from matplotlib.patches import Patch
 
-SKILL = Path(r"C:\Users\93529\.codex\skills\nature-figure\scripts")
+SKILL = Path.home() / ".codex" / "skills" / "nature-figure" / "scripts"
 if SKILL.exists():
     sys.path.insert(0, str(SKILL))
 try:
@@ -34,7 +34,11 @@ except Exception:  # analysis，analysis
 
 ROOT = Path(__file__).resolve().parents[1]
 RES = ROOT / "results"
+if not (RES / "exp_ashare_active").is_dir():
+    RES = ROOT / "original_868_results" / "experiment"
 SYS = ROOT / "syseng" / "results"
+if not (SYS / "year_level.csv").is_file():
+    SYS = ROOT / "original_868_results" / "analysis"
 FIG = ROOT / "syseng" / "figures"
 FIG.mkdir(parents=True, exist_ok=True)
 

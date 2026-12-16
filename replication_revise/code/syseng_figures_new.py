@@ -23,7 +23,11 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 RES = ROOT / "results"
+if not (RES / "exp_ashare_active").is_dir():
+    RES = ROOT / "original_868_results" / "experiment"
 SYS = ROOT / "syseng" / "results"
+if not (SYS / "year_level.csv").is_file():
+    SYS = ROOT / "original_868_results" / "analysis"
 FIG = ROOT / "syseng" / "figures"
 FIG.mkdir(parents=True, exist_ok=True)
 

@@ -14,7 +14,7 @@ import numpy as np
 import pandas as pd
 import statsmodels.api as sm
 
-BASE = Path("/Users/yilewang/workspace/10-projects/29-resubmit/analysis")
+BASE = Path(__file__).resolve().parent
 RESULTS = BASE / "results_full"
 
 

@@ -16,8 +16,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-BASE = Path("/Users/yilewang/workspace/10-projects/29-resubmit/analysis")
-REPL = Path("/Users/yilewang/workspace/10-projects/29-resubmit/replication")
+BASE = Path(__file__).resolve().parents[2] / "analysis"
+REPL = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPL / "code"))
 sys.path.insert(0, str(BASE))
 

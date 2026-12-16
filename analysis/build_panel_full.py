@@ -17,7 +17,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-BASE = Path("/Users/yilewang/workspace/10-projects/29-resubmit/analysis")
+BASE = Path(__file__).resolve().parent
 OUT = BASE / "data_full_tencent"
 DAILY = OUT / "daily"
 ST_PATTERN = r"(?:ST|\*|退$|退市|摘牌)"

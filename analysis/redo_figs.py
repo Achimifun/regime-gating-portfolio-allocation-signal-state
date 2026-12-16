@@ -7,8 +7,9 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-BASE=Path("/Users/yilewang/workspace/10-projects/29-resubmit/analysis")
-OUT=Path("/Users/yilewang/workspace/10-projects/29-resubmit/manuscript/figures")
+BASE=Path(__file__).resolve().parent
+OUT=Path(__file__).resolve().parents[1] / "replication_revise" / "figures"
+OUT.mkdir(parents=True, exist_ok=True)
 plt.rcParams.update({
     "font.family":"serif","font.serif":["Times New Roman"],"font.weight":"bold",
     "axes.labelweight":"bold","axes.titleweight":"bold","font.size":12,

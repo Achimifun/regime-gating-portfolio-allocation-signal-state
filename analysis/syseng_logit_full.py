@@ -22,8 +22,8 @@ import numpy as np
 import pandas as pd
 import statsmodels.api as sm
 
-ROOT = Path("/Users/yilewang/workspace/10-projects/29-resubmit/analysis/data_full_ak")
-OUT = Path("/Users/yilewang/workspace/10-projects/29-resubmit/analysis/results_full")
+ROOT = Path(__file__).resolve().parent / "data_full_ak"
+OUT = Path(__file__).resolve().parent / "results_full"
 OUT.mkdir(parents=True, exist_ok=True)
 
 VARS_CN = {

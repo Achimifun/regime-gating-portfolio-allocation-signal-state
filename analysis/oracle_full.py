@@ -3,8 +3,8 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 import numpy as np, pandas as pd
-BASE=Path("/Users/yilewang/workspace/10-projects/29-resubmit/analysis")
-REPL=Path("/Users/yilewang/workspace/10-projects/29-resubmit/replication")
+BASE=Path(__file__).resolve().parent
+REPL=Path(__file__).resolve().parents[1] / "replication_revise"
 sys.path.insert(0,str(REPL/"code")); sys.path.insert(0,str(BASE))
 import backtest as bt, complementarity as cp, experiments as ex, panel_data as pdmod
 from model import EXPERT_FEATURES, expert_scores, expert_weights

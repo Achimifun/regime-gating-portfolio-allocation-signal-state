@@ -14,12 +14,12 @@ from pathlib import Path
 
 import pandas as pd
 
-CODE = Path("/Users/yilewang/workspace/10-projects/29-resubmit/replication/code")
+CODE = Path(__file__).resolve().parents[1] / "code"
 sys.path.insert(0, str(CODE))
 import ashare_api as aa  # noqa: E402
 import em_api  # noqa: E402
 
-OUT = Path("/Users/yilewang/workspace/10-projects/29-resubmit/analysis/data_full_tencent")
+OUT = Path(__file__).resolve().parents[2] / "analysis" / "data_full_tencent"
 DAILY = OUT / "daily"
 DAILY.mkdir(parents=True, exist_ok=True)
 

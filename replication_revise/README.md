@@ -20,7 +20,7 @@ The 712 MB of raw daily files are not included; they can be rebuilt with `code/d
 
 ## Reproduction order
 
-Run from the repository root with Python 3.9+ and the packages in `requirements.txt`:
+Run from `replication_revise/` with Python 3.9+ and the packages in `requirements.txt`:
 
 1. **Rebuild panel (optional; `data/panel_monthly.parquet` is already supplied):**
    `python code/download_akshare.py`
@@ -46,7 +46,7 @@ Run from the repository root with Python 3.9+ and the packages in `requirements.
    `python -I code/make_figures_v2.py`
    `python -I code/redo_figs.py`
 
-Note: the scripts use hard-coded absolute paths from the working session in a few places; adjust the `BASE`/`DATA` constants to the local repository root before running.
+The scripts resolve default paths from their locations in the checkout. Relative command-line paths, such as `--data-dir data`, are resolved from the working directory. The main experiment writes to `../analysis/results_full/`.
 
 ## Key results (full sample, 5,203 stocks, mean pool 1,845, 2014–2025)
 
