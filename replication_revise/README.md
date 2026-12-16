@@ -8,7 +8,7 @@ This package reproduces the revised empirical results. The main change relative 
 
 - `code/`: archived analysis modules plus the new scripts used in this revision.
 - `data/`:
-  - `panel_monthly.parquet`: 750,557 rows, 5,203 securities, 262 formation months (2006-01 to 2026-10), all point-in-time features, returns, tradability, and universe flags.
+  - `panel_monthly.parquet`: 750,557 rows, 5,203 securities, 262 formation months (2005-01 to 2026-10), all point-in-time features, returns, tradability, and universe flags.
   - `index_daily.parquet`: monthly market environment and regime variables.
   - `securities.parquet`: security master with listing dates and industry.
   - `panel_manifest.json`, `download_manifest.json`: construction rules and retrieval metadata.
